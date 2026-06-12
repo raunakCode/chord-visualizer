@@ -1,0 +1,9 @@
+node_modules
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+
+# vosk speech model (fetched by scripts/download-model.mjs)
+src/renderer/public/models/
